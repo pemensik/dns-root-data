@@ -2,6 +2,7 @@ Source: dns-root-data
 Section: misc
 Priority: optional
 Maintainer: Ondřej Surý <ondrej@debian.org>
+Uploaders: Robert Edmonds <edmonds@debian.org>
 Build-Depends: debhelper (>= 8.0.0),
 	       unbound-anchor,
 	       openssl,
