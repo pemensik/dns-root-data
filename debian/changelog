@@ -3,7 +3,8 @@ dns-root-data (2014060201+1) unstable; urgency=low
   * Add Robert Edmonds as co-maintainer
   * Don't install root zone (it changes too often) and install static data
     into /usr/share/dns/
-  * Add trust-anchors documentation
+  * Also install dnssec-trust-anchor documentation into the package
+  * Strip unbound-anchor metadata from root.key when fetching new root.key
 
  -- Ondřej Surý <ondrej@debian.org>  Mon, 30 Jun 2014 10:42:07 +0200
 
