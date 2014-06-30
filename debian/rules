@@ -37,9 +37,6 @@ override_dh_auto_build:
 	# Compare the DS from root.key and from root-anchors.xml
 	diff root-anchors.ds root.ds
 
-	# Verify signature on root.zone using validated root.key
-	dnssec-verify -o . root.zone root.key 
-
 override_dh_auto_clean:
 	rm -f root-anchors.ds root.ds
 

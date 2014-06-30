@@ -22,5 +22,5 @@ Description: DNS root data including root zone and DNSSEC key
  by IANA to be used by various DNS software as a common source
  of DNS root zone data, namely:
  .
-  * Root Hints and Zone Files (root.hints, root.zone)
+  * Root Hints (root.hints)
   * Root Trust Anchors (root.key, root.ds)

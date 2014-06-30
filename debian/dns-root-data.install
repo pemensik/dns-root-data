@@ -1,1 +1,1 @@
-root.* /etc/dns/
+root.* /usr/share/dns/
