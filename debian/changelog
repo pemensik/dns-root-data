@@ -1,3 +1,9 @@
+dns-root-data (2014060201+2) unstable; urgency=medium
+
+  * Use full path for dnssec-dsfromkey (Closes: #760103)
+
+ -- Ondřej Surý <ondrej@debian.org>  Thu, 04 Sep 2014 13:12:40 +0200
+
 dns-root-data (2014060201+1) unstable; urgency=low
 
   * Add Robert Edmonds as co-maintainer
