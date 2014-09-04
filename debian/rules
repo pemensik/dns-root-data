@@ -32,7 +32,7 @@ override_dh_auto_build:
 	root-anchors.ds
 
 	# Create key from downloaded root.key
-	dnssec-dsfromkey -2 root.key > root.ds
+	/usr/sbin/dnssec-dsfromkey -2 root.key > root.ds
 
 	# Compare the DS from root.key and from root-anchors.xml
 	diff root-anchors.ds root.ds
