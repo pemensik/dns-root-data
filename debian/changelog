@@ -1,3 +1,10 @@
+dns-root-data (2014060201+3) unstable; urgency=medium
+
+  * Move the package under Debian DNS Maintainers umbrella
+  * Implement the H.ROOT-SERVERS.NET IP addresses changes
+
+ -- Ondřej Surý <ondrej@debian.org>  Tue, 01 Sep 2015 13:32:02 +0200
+
 dns-root-data (2014060201+2) unstable; urgency=medium
 
   * Use full path for dnssec-dsfromkey (Closes: #760103)
