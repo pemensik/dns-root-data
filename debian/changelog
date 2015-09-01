@@ -1,4 +1,4 @@
-dns-root-data (2014060201+3) unstable; urgency=medium
+dns-root-data (2015090101+1) unstable; urgency=medium
 
   * Move the package under Debian DNS Maintainers umbrella
   * Implement the H.ROOT-SERVERS.NET IP addresses changes
