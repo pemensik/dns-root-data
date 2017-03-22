@@ -7,8 +7,8 @@ Uploaders: Ondřej Surý <ondrej@debian.org>,
 Build-Depends: debhelper (>= 8.0.0),
 	       unbound-anchor,
 	       openssl,
-	       bind9utils,
-	       libxml2-utils
+	       ldnsutils,
+	       xml2
 Standards-Version: 3.9.6
 Homepage: https://data.iana.org/root-anchors/
 Vcs-Git: git://git.debian.org/pkg-dns/dns-root-data.git
