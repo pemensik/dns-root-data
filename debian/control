@@ -7,7 +7,6 @@ Uploaders: Ondřej Surý <ondrej@debian.org>,
 Build-Depends: debhelper (>= 8.0.0),
 	       unbound-anchor,
 	       openssl,
-	       gnupg2,
 	       bind9utils,
 	       libxml2-utils
 Standards-Version: 3.9.6
