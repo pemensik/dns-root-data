@@ -5,15 +5,15 @@ unset ZONE KTAG ALGO DTYPE DIGEST
 TTL=172800
 
 export IFS="="
-xml2 | while read KEY VAL; do
+xml2 | while read -r KEY VAL; do
     case "$KEY" in
 	"/TrustAnchor/Zone") ZONE="$VAL";;
 	"/TrustAnchor/KeyDigest/KeyTag") KTAG="$VAL";;
 	"/TrustAnchor/KeyDigest/Algorithm") ALGO="$VAL";;
 	"/TrustAnchor/KeyDigest/DigestType") DTYPE="$VAL";;
 	"/TrustAnchor/KeyDigest/Digest")
-	    DIGEST="$(echo "$VAL" | tr "[A-Z]" "[a-z]")"
-	    if [ -z "$ZONE" -o -z "$KTAG" -o -z "$ALGO" -o -z "$DTYPE" ]; then
+	    DIGEST="$(echo "$VAL" | tr "[:upper:]" "[:lower:]")"
+	    if [ -z "$ZONE" ] || [ -z "$KTAG" ] || [ -z "$ALGO" ] || [ -z "$DTYPE" ]; then
 		echo "Missing some KeyDigest parameter"
 		exit 1
 	    fi
