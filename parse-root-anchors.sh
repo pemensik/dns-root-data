@@ -17,7 +17,7 @@ xml2 | while read KEY VAL; do
 		echo "Missing some KeyDigest parameter"
 		exit 1
 	    fi
-	    echo "$ZONE\t$TTL\tIN\tDS\t$KTAG $ALGO $DTYPE $DIGEST"
+	    printf "%s\t%s\tIN\tDS\t%s %s %s %s\n" "$ZONE" "$TTL" "$KTAG" "$ALGO" "$DTYPE" "$DIGEST"
 	    unset KTAG ALGO DTYPE DIGEST
 	    ;;
     esac
