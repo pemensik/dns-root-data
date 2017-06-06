@@ -1,3 +1,11 @@
+dns-root-data (2017041102) unstable; urgency=high
+
+  [ Robert Edmonds ]
+  * Change DS creation to omit TTL and use spaces instead of tabs
+    (Closes: #864016)
+
+ -- Ondřej Surý <ondrej@debian.org>  Tue, 06 Jun 2017 12:54:28 +0200
+
 dns-root-data (2017041101) unstable; urgency=medium
 
   * Fix parse-root-anchors.sh in non-dash shells (Closes: #862252)
