@@ -3,6 +3,7 @@ Section: misc
 Priority: optional
 Maintainer: Debian DNS Maintainers <pkg-dns-devel@lists.alioth.debian.org>
 Uploaders:
+ Daniel Kahn Gillmor <dkg@fifthhorseman.net>,
  Ondřej Surý <ondrej@debian.org>,
  Robert Edmonds <edmonds@debian.org>,
 Build-Depends:
