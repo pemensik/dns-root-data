@@ -2,13 +2,15 @@ Source: dns-root-data
 Section: misc
 Priority: optional
 Maintainer: Debian DNS Maintainers <pkg-dns-devel@lists.alioth.debian.org>
-Uploaders: Ondřej Surý <ondrej@debian.org>,
-	   Robert Edmonds <edmonds@debian.org>
-Build-Depends: debhelper (>= 8.0.0),
-	       unbound-anchor,
-	       openssl,
-	       ldnsutils,
-	       xml2
+Uploaders:
+ Ondřej Surý <ondrej@debian.org>,
+ Robert Edmonds <edmonds@debian.org>,
+Build-Depends:
+ debhelper (>= 8.0.0),
+ ldnsutils,
+ openssl,
+ unbound-anchor,
+ xml2,
 Standards-Version: 3.9.6
 Homepage: https://data.iana.org/root-anchors/
 Vcs-Git: git://git.debian.org/pkg-dns/dns-root-data.git
@@ -16,7 +18,8 @@ Vcs-Browser: http://git.debian.org/?p=pkg-dns/dns-root-data.git;a=summary
 
 Package: dns-root-data
 Architecture: all
-Depends: ${misc:Depends}
+Depends:
+ ${misc:Depends},
 Description: DNS root data including root zone and DNSSEC key
  This package contains various root zone related data as published
  by IANA to be used by various DNS software as a common source
