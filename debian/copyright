@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: IANA Root Zone Management
-Source: http://www.iana.org/domains/root/files
+Source: https://www.iana.org/domains/root/files
 
 Files: *
 Copyright: Copyright (c) 2010-2018 Internet Corporation For Assigned Names and Numbers
