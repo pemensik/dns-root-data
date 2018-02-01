@@ -3,8 +3,8 @@ Upstream-Name: IANA Root Zone Management
 Source: http://www.iana.org/domains/root/files
 
 Files: *
-Copyright: Copyright (c) 2010 Internet Corporation For Assigned Names and Numbers
-License:
+Copyright: Copyright (c) 2010-2018 Internet Corporation For Assigned Names and Numbers
+License: ICANN-Public
  ICANN asserts no property rights to any of the IANA registries or
  public keys we maintain. You are free to redistribute the IANA
  registry files, the root zone file and the root public keys.
