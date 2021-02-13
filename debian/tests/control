@@ -1,2 +1,5 @@
 Tests: baseline
-Depends: @, knot-resolver, knot-dnsutils
+Depends:
+ knot-dnsutils,
+ knot-resolver,
+ @,
