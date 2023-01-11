@@ -1,4 +1,4 @@
-dns-root-data (20230101) unstable; urgency=medium
+dns-root-data (2023010101) unstable; urgency=medium
 
   * merge current root hints and signatures (same contents as before)
   * d/copyright: bump to 2023
