@@ -15,7 +15,7 @@ override_dh_auto_build:
 	openssl smime -verify -content signed-file -CAfile icannbundle.pem -inform DER -in root-anchors.p7s -content root-anchors.xml -out /dev/null
 
 	# Verify root.hints
-	gpgv --keyring $(CURDIR)/registry-admin.key $(CURDIR)/root.hints.sig $(CURDIR)/root.hints
+	gpgv --keyring `pwd`/registry-admin.key root.hints.sig root.hints
 
 	# Create the DS records from the validated root-anchors.xml
 	./parse-root-anchors.sh < root-anchors.xml | sort -k 4 -n > root-anchors.ds
@@ -32,10 +32,10 @@ override_dh_auto_clean:
 get_orig_source:
 	# Obtain the DNSKEY records from the live DNS
 	/usr/sbin/unbound-anchor -v \
-		-a $(CURDIR)/root-auto.key \
+		-a root-auto.key \
 		|| echo "Check the root-auto.key"
-	< $(CURDIR)/root-auto.key grep -Ev "^($$|;)" | sed -e 's/ ;;count=.*//' > $(CURDIR)/root.key
-	rm $(CURDIR)/root-auto.key
+	< root-auto.key grep -Ev "^($$|;)" | sed -e 's/ ;;count=.*//' > root.key
+	rm root-auto.key
 	./update-root-hints.sh
 	./update-root-anchors.sh
 
