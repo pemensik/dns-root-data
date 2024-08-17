@@ -23,11 +23,12 @@ override_dh_auto_build:
 	# Create the DS records from the DNSKEY records
 	/usr/bin/ldns-key2ds -n -2 root.key | cut --fields=1,3- --output-delimiter=' ' | sort -k 4 -n > root-dns.ds
 
-	# Compare the DS records from root.key and from root-anchors.xml
-	diff -u root-anchors.ds root-dns.ds
+	# Keep the DS records from root-anchors.xml which had a corresponding
+	# DNSKEY record in the live DNS.
+	comm root-anchors.ds root-dns.ds -12 > root.ds
 
 override_dh_auto_clean:
-	rm -f root-anchors.ds root-dns.ds
+	rm -f root-anchors.ds root-dns.ds root.ds
 
 get_orig_source:
 	# Obtain the DNSKEY records from the live DNS
