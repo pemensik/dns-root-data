@@ -32,9 +32,9 @@ override_dh_auto_clean:
 get_orig_source:
 	# Create root.key and root.hints using wget and unbound-anchor
 	# This needs Internet connection
-	/usr/sbin/unbound-anchor \
+	/usr/sbin/unbound-anchor -v \
 		-a $(CURDIR)/root-auto.key \
-		-c $(CURDIR)/icannbundle.pem || echo "Check the root-auto.key"
+		|| echo "Check the root-auto.key"
 	< $(CURDIR)/root-auto.key grep -Ev "^($$|;)" | sed -e 's/ ;;count=.*//' > $(CURDIR)/root.key
 	rm $(CURDIR)/root-auto.key
 	./update-root-hints.sh
