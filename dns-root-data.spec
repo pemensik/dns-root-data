@@ -2,7 +2,7 @@
 
 Name:           dns-root-data
 Version:        2024071800
-Release:        1%{?dist}
+Release:        %autorelease
 Summary:        DNS root hints and DNSSEC trust anchor
 
 License:        MIT
@@ -66,5 +66,4 @@ install -p -m644 root-anchors.xml %{buildroot}%{_datadir}/%{name}/
 
 
 %changelog
-* Sun Nov 10 2024 Petr Menšík <pemensik@redhat.com>
-- Initial spec converted from Debian package
+%autochangelog
