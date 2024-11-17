@@ -1,3 +1,15 @@
+dns-root-data (2024071801) unstable; urgency=medium
+
+  * Actually add the DNSKEY record for KSK-2024, which was not distributed
+    in release 2024071800 because it is not yet published in the root zone.
+  * Replace the parser of the root-anchors.xml file with a new one which
+    follows RFC 7958bis and will output all valid and not expired DS and
+    DNSKEY records, no matter if they are currently published in the root
+    zone or not.
+  * Document the package in README.Debian. (Closes: #995890)
+
+ -- Marco d'Itri <md@linux.it>  Sun, 17 Nov 2024 21:57:17 +0100
+
 dns-root-data (2024071800) unstable; urgency=medium
 
   * Update root-anchors.xml and its signature to add the new KSK-2024.
