@@ -3,7 +3,6 @@
 
 wget -O root-anchors.xml.NEW https://data.iana.org/root-anchors/root-anchors.xml
 
-# ignore the update date, which changes daily
 if diff -u root-anchors.xml root-anchors.xml.NEW; then
   echo "root-anchors.xml has NOT changed."
   rm root-anchors.xml.NEW
