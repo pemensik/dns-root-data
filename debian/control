@@ -10,15 +10,12 @@ Uploaders:
 Build-Depends:
  debhelper-compat (= 13),
  gpgv,
- ldnsutils,
  libdatetime-format-rfc3339-perl,
  libdatetime-perl,
  libnet-dns-perl,
  libpath-tiny-perl,
  libxml-libxml-perl,
  openssl,
- unbound-anchor,
- xml2,
 Standards-Version: 4.7.0.0
 Homepage: https://data.iana.org/root-anchors/
 Vcs-Git: https://salsa.debian.org/dns-team/dns-root-data.git
