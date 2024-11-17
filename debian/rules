@@ -12,7 +12,7 @@ override_dh_auto_configure override_dh_auto_install:
 
 override_dh_auto_build:
 	# Verify root-anchors.xml using OpenSSL
-	openssl smime -verify -content signed-file -CAfile icannbundle.pem -inform DER -in root-anchors.p7s -content root-anchors.xml -out /dev/null
+	openssl smime -verify -CAfile icannbundle.pem -inform DER -in root-anchors.p7s -content root-anchors.xml -out /dev/null
 
 	# Verify root.hints
 	gpgv --keyring `pwd`/registry-admin.key root.hints.sig root.hints
