@@ -48,8 +48,11 @@ install -p -m 0644 root.{key,ds} %{buildroot}%{_datadir}/%{name}
 %files
 %license debian/copyright
 %doc debian/README.Debian
-%{_datadir}/%{name}/
+%dir %{_datadir}/%{name}/
+%{_datadir}/%{name}/root-anchors.xml
+%{_datadir}/%{name}/root-anchors.p7s
 %{_datadir}/%{name}/root.hints
+%{_datadir}/%{name}/root.hints.sig
 %{_datadir}/%{name}/root.key
 %{_datadir}/%{name}/root.ds
 
