@@ -5,12 +5,13 @@ Version:        2025080400
 Release:        %autorelease
 Summary:        DNS root hints and DNSSEC trust anchor
 
-License:        MIT
+License:        MIT and CC0-1.0
+# Part of data is covered by https://www.iana.org/help/licensing-terms
 URL:            https://data.iana.org/root-anchors/
 VCS:            git:%{forgeurl}.git
 Source0:        %{forgeurl}/-/archive/debian/%{version}/dns-root-data-debian-%{version}.tar.bz2
 Source1:        https://data.iana.org/root-anchors/icannbundle.pem
-# This is DSA 1024b key. But not better signature is provided
+# This is DSA 1024b key. But no better signature is provided
 Source2:        https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xf0cb1a326bdf3f3efa3a01fa937bb869e3a238c5#/registry-admin.key
 
 BuildRequires:  perl-interpreter
