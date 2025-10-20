@@ -9,6 +9,9 @@ License:        MIT
 URL:            https://data.iana.org/root-anchors/
 VCS:            git:%{forgeurl}.git
 Source0:        %{forgeurl}/-/archive/debian/%{version}/dns-root-data-debian-%{version}.tar.bz2
+Source1:        https://data.iana.org/root-anchors/icannbundle.pem
+# This is DSA 1024b key. But not better signature is provided
+Source2:        https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xf0cb1a326bdf3f3efa3a01fa937bb869e3a238c5#/registry-admin.key
 
 BuildRequires:  perl-interpreter
 BuildRequires:  perl(XML::LibXML)
@@ -30,8 +33,8 @@ of DNS root zone data, namely:
 %prep
 %autosetup -n %{name}-debian-%{version}
 
-%{gpgverify} --keyring=registry-admin.key --data=root.hints --signature=root.hints.sig
-openssl smime -verify -CAfile icannbundle.pem -inform DER -in root-anchors.p7s -content root-anchors.xml -out /dev/null
+%{gpgverify} --keyring=%{SOURCE2} --data=root.hints --signature=root.hints.sig
+openssl smime -verify -CAfile %{SOURCE1} -inform DER -in root-anchors.p7s -content root-anchors.xml -out /dev/null
 
 
 %build
